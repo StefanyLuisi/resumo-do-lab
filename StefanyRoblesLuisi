@@ -1,0 +1,68 @@
+#  Resumo das Lições Aprendidas no Lab da DIO – Microsoft Azure
+
+Este repositório contém o resumo das principais lições aprendidas durante o desenvolvimento do laboratório prático oferecido na plataforma [DIO](https://www.dio.me/), com foco em serviços do **Microsoft Azure**.
+
+---
+
+##  Introdução e Personalização do Portal Azure
+
+A instrutora iniciou o lab explicando que, ao acessar o **portal do Azure**, podemos **personalizar nossa conta** de forma simples. As principais opções incluem:
+
+- Alterar o **idioma** da interface.
+- Escolher **temas e aparência** (modo claro, escuro, etc.).
+- Ajustar as **exibições e atalhos** conforme nossas preferências.
+
+Essas configurações tornam a experiência mais fluida e personalizada.
+
+---
+
+##  Explorando o Portal: Categorias de Serviços
+
+O Azure organiza seus recursos em **categorias**, facilitando o acesso e uso de seus diversos serviços. Algumas delas:
+
+- **IA + Machine Learning:** serviços com inteligência artificial, aprendizado de máquina, visão computacional, etc.
+- **Análises (Analytics):** ferramentas como Azure Synapse Analytics, Power BI Embedded.
+- **Computação (Compute):** criação e gerenciamento de máquinas virtuais, contêineres e outros recursos.
+- **Contêineres (Containers):** como Azure Kubernetes Service (AKS) e Azure Container Instances (ACI).
+- **Bancos de dados (Databases):** suporte a SQL, NoSQL, PostgreSQL, MySQL, Cosmos DB e mais.
+- **DevOps:** integração contínua (CI), entrega contínua (CD), repositórios, pipelines.
+- **Rede (Networking):** balanceadores de carga, VPNs, bastions, firewalls, redes virtuais.
+- **Armazenamento (Storage):** discos, contas de armazenamento, backup, migração de dados.
+
+---
+
+##  Exemplos de Serviços por Categoria
+
+###  Computação (Compute)
+
+- **Área de Trabalho Virtual do Azure (AVD):** cria um ambiente remoto acessível pela nuvem.
+- **Chaves SSH:** acesso seguro a VMs (especialmente Linux).
+- **PaaS (Plataforma como Serviço):** cria e roda apps sem gerenciar infraestrutura.
+
+###  Redes (Networking)
+
+- **Azure Bastion:** acesso seguro a máquinas virtuais via navegador, sem expor IP público.
+- Outros recursos: VPN Gateway, NAT Gateway, Firewall do Azure, etc.
+
+###  Armazenamento (Storage)
+
+- **Servidores e Discos:** utilizados para armazenar dados em VMs.
+- **Migração de Dados:** ferramentas como Azure Migrate ou Azure Data Box.
+- **Contas de Armazenamento:** gerenciam blobs, tabelas, arquivos e filas.
+
+---
+
+##  Conclusão
+
+O portal Azure apresenta uma interface intuitiva com organização por categorias, facilitando o aprendizado e a gestão dos serviços.
+
+Durante o lab foi possível:
+
+- Entender a estrutura básica do Azure.
+- Navegar pelas categorias e identificar os serviços.
+- Compreender como os recursos se conectam para criar soluções em nuvem robustas, escaláveis e seguras.
+
+---
+
+>  **Este resumo foi elaborado por mim como parte do meu processo de aprendizado na jornada Microsoft Azure pela DIO.**
+
